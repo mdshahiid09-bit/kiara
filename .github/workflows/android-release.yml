@@ -73,7 +73,8 @@ jobs:
         run: |
           CLEAN_VER="${KIARA_VERSION_NAME#v}"
           export KIARA_VERSION_NAME="$CLEAN_VER"
-          gradle testDebugUnitTest assembleRelease --stacktrace
+          gradle testDebugUnitTest --stacktrace
+          gradle assembleRelease --stacktrace
 
       - name: Verify APK Package ID, Signing Identity & Generate Release Metadata
         id: verify
