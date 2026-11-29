@@ -224,7 +224,7 @@ fun HomeScreen(
         AlertDialog(
             onDismissRequest = { pendingConfirmCommand = null },
             title = { Text("Confirm Sensitive Action") },
-            text = { Text("Allow KIARA to execute: "$cmd"?") },
+            text = { Text("Allow KIARA to execute: '$cmd'?") },
             confirmButton = {
                 Button(onClick = {
                     pendingConfirmCommand = null

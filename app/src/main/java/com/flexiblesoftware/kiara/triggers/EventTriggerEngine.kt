@@ -103,7 +103,7 @@ class EventTriggerEngine(
                 triggerType = TriggerType.BATTERY_LOW.key,
                 conditionValue = "20",
                 actionToolName = "set_low_effects",
-                actionParamsJson = "{"enable":"true"}",
+                actionParamsJson = "{\"enable\":\"true\"}",
                 enabled = true
             ),
             EventTriggerEntity(
@@ -135,7 +135,7 @@ class EventTriggerEngine(
                 triggerType = TriggerType.BT_CONNECTED.key,
                 conditionValue = "",
                 actionToolName = "set_media_volume",
-                actionParamsJson = "{"percent":"70"}",
+                actionParamsJson = "{\"percent\":\"70\"}",
                 enabled = false
             )
         )
