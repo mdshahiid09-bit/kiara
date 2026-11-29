@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KIARA</string>
+    <string name="accessibility_service_label">KIARA Screen Assistant</string>
+    <string name="accessibility_service_description">User-authorized screen analysis, instant contextual replies, and precision touch/control automation. Automatically pauses on password, OTP, and banking screens.</string>
+</resources>
