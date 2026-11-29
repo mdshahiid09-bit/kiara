@@ -90,7 +90,7 @@ jobs:
           cp "$APK_SRC" "$APK_OUT"
 
           BUILD_TOOLS=$(ls -d "${ANDROID_HOME}/build-tools/"* | sort -V | tail -n 1)
-          PKG_ID=$("${BUILD_TOOLS}/aapt" dump badging "$APK_OUT" | grep -oP "package: name='\K[^']+")
+          PKG_ID=$("${BUILD_TOOLS}/aapt2" dump badging "$APK_OUT" | grep -oP "package: name='\K[^']+")
           if [ "$PKG_ID" != "com.flexiblesoftware.kiara" ]; then
             echo "ERROR: Package ID mismatch ($PKG_ID)" >&2
             exit 1

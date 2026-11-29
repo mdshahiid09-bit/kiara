@@ -18,3 +18,16 @@
 # OkHttp
 -dontwarn okhttp3.**
 -dontwarn okio.**
+
+# Security-Crypto / Tink / OkHttp optional JVM classes
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+-dontwarn javax.annotation.**
+-dontwarn com.google.crypto.tink.**
+-dontwarn sun.misc.**
+-dontwarn org.codehaus.mojo.animal_sniffer.**
+-dontwarn kotlin.jvm.functions.**
+-keep class com.flexiblesoftware.kiara.data.db.** { *; }
+-keep class com.flexiblesoftware.kiara.update.** { *; }
+-keep class com.flexiblesoftware.kiara.data.prefs.** { *; }
